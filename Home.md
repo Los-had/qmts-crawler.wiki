@@ -1,13 +1,11 @@
 # Welcome to the qmts-crawler wiki/documentation!
 
-* Commands
-* Installing
-* Contributing
-* License
+* [Commands](https://github.com/Los-had/qmts-crawler/wiki#commands)
+* [Installing](https://github.com/Los-had/qmts-crawler/wiki#installing)
+* [Contributing](https://github.com/Los-had/qmts-crawler/wiki#contributing)
+* [License](https://github.com/Los-had/qmts-crawler/wiki#license)
 
-## Installing and running the crawler
-
-Documentation: [https://github.com/Los-had/qmts-crawler/wiki/](https://github.com/Los-had/qmts-crawler/wiki/)
+## Installing
 
 Clone the repository:
 ```
