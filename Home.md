@@ -1,5 +1,7 @@
 # Welcome to the qmts-crawler wiki/documentation!
 
+To be added: [https://github.com/Los-had/qmts-crawler/issues/1](https://github.com/Los-had/qmts-crawler/issues/1)
+
 * [Commands](https://github.com/Los-had/qmts-crawler/wiki#commands)
 * [Installing](https://github.com/Los-had/qmts-crawler/wiki#installing)
 * [Contributing](https://github.com/Los-had/qmts-crawler/wiki#contributing)
